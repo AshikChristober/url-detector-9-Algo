@@ -1,0 +1,28 @@
+{
+  "type": "service_account",
+  "project_id": "url-phishing-b01e3",
+  "private_key_id": "fcef4a5dc2009ac721b6408b741e5d0fab079f9f",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDAXmhT18a7alIi\nIb2bNzXl1yBIRU/W+4t/eOVwX4n3DLhiVOMCYdbrUtO6kg/uDB6k4h2iYdUZF4Ko\nRiSO9Uim/NtH9m5t7644I11QvPGLsoOuIA4a2qgTI910jYkwqvoptpkMbanMAJ/e\nmzt4KBDNzvaJPFlA+LcuxUVDbUY534KvSywX4yTQdA5cpDLQdhMnVk+zGaU9XIj2\n701t5FUrvYfoFlBiKM1sZXn0rD7axMlLzLq04U/t8+ioMRMLUKxqleoW8M+zRcJe\n0vHybVJywk0hHJfQA0RPvT/N0Tb3Q5ig87zEIMXU/siKY2ym0S5v1CHCSs+dI9i8\nm7hb30+vAgMBAAECggEAS624YGeujLOWrUvV0nblcs7vqc7uynY6WoM+zDchyTnN\nXg3kIt9H1FtI5Yip0K4e7iHwo53WXmEz6yxxHHadxugKAmUN650Tzo0HHIjAhANO\nL5X3xpPH9IOzDzPRSX6yHO/zhQKtfo6uVj5+plYoyjbGIZZGzLssIa/FAHJAYup/\nT8HIYewLei2Od7Hyd9vdqGL61v0ZWDuM8g7o3hu9PSurvO/JBc3ECCYzC5gYSk+R\nzCLh+7xaAZN5i7AukhhAWyL4PYyW7fvuvdU73XBUs7jyO5Gl99dsTEll5UXRH5Kv\nbCOiva0LkWC+gUYT7oI/TfUxSFMgPfdNtWWypK8b8QKBgQDja3R+LpGePWoX3HbG\nOILx/+zjDIPV/EXp2iRxmfI4U0YVfTRZfqTlSuXza6nVG3gjczq7hSU/mWvTuBCN\nY34c01QRkrwS/Q3D3vgTfKE/GQqg6wCrI4UswbrZQVEEvYpSAVf0r5FWYbtJyToI\nZCUXTUGDdyuHF4Q0bFz37aaKUQKBgQDYi0sSvE9fPhbUZ/7k7r9jYRqp47SAoGAI\nCxhTwfzaRqq46fOao/XgPOubqqc24X33FbPjlke9mccyFWYod5VLDPMuyovXZppJ\nQkJiUYONG2Abfi50/z+pIoI/Ul9+z4SNQbZadCamYSKAY0Fb1arixXOcqjXSawIE\nzvzOb9e5/wKBgBvgEvJYgO7VdkigdEqNqLdC+GVIJmy3NFaar3bhOMhgpKmDpEQH\n+uxEBvWUT8fYSxyFRkCv7EXkZ0wXNqgt9spPuPFCfB0TuXk1vlCdKSKTzjK1O2q+\nutcmk+GHWQfst6Sfl4ldb8IXzp4XtS5MICPAC3SyyboQTtsiIS8eiRhRAoGAXDje\njSkjyJVB1c5AkTFY0zM8ztPKQOmMXICVKL66OB/Wf5ArjlV71rc7RH2mX0ojgoJ8\nrVWIUihW3G6epmdfbqoiO3BJpD/vP3n3mbXLh+H7yVmw4WT/sMGgpOUpBHHOqvYs\nelNzTnKZ5gHfiQPzlkavWS5oY6ftIS0iH60kO/MCgYBCCdJbzGIBp9y1GPfaBP+H\nToDY6ij7xoyFpY6Hu7tKjkRpK9ZKc7OAYQwaAP+CM37u172TS2pWD6QT0KBOCcyM\nlKXUCxNr7FtVA/V8XXebJ8ZF/RYN4qH7norls4l0GQ5r/Zt6Ek7riCqc1WwnJmyN\np2ryJknmt10fkGVhN/av4g==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@url-phishing-b01e3.iam.gserviceaccount.com",
+  "client_id": "115542705329171070125",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40url-phishing-b01e3.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com",
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "venv",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "runtime": "python313"
+    }
+  ]
+}
